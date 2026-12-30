@@ -1,0 +1,9 @@
+From: "University Administration" <office@university.example.edu>
+Reply-To: office@university.example.edu
+To: user@example.com
+Subject: University Office Opening Hours
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+The university office will operate from 9:00 to 17:00 on weekdays.

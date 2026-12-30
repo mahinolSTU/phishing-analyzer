@@ -1,0 +1,20 @@
+From: "Apple Account Security" <security@apple-account.example.net>
+Reply-To: account-support@example.org
+To: user@example.com
+Subject: Important: Apple Account Security Notification
+Authentication-Results: mx.example.net; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Customer,
+
+We detected an unusual sign-in attempt on your Apple account.
+
+For your protection, please verify your identity and confirm your account password.
+
+If you do not complete this process immediately, access to your account may be restricted.
+
+Review your account:
+http://192.0.2.70/apple-verification
+
+Apple Account Security Team

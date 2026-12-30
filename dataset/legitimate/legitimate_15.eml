@@ -1,0 +1,9 @@
+From: "IT Department" <it@university.example.edu>
+Reply-To: it@university.example.edu
+To: user@example.com
+Subject: Password Change Confirmation
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Your university account password was successfully changed following your request.

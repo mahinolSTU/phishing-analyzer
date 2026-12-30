@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+# Old versions and local backups
+*_old.py
+*_backup.py
+analyzer_legacy.py
+
+# Standalone test emails
+normal.eml
+urgent.eml
+tricky.eml

@@ -1,0 +1,15 @@
+From: "Security Notification" <notice@account-protection.example.net>
+Reply-To: recovery@example.org
+To: user@example.com
+Subject: New Device Login Notification
+Authentication-Results: mx.example.net; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+A new device accessed your account.
+
+If this was not you, confirm your current password and
+security code immediately.
+
+Review activity:
+http://192.0.2.14/security

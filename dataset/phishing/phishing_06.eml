@@ -1,0 +1,20 @@
+From: "Netflix Billing Support" <billing@netflix-payment.example.net>
+Reply-To: payment-support@example.org
+To: user@example.com
+Subject: Payment Failed: Update Your Billing Information
+Authentication-Results: mx.example.net; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Customer,
+
+We were unable to process your latest subscription payment.
+
+Your Netflix subscription may be suspended unless you update your billing information.
+
+Please confirm your credit card and payment details immediately.
+
+Update your payment information:
+http://192.0.2.60/billing-update
+
+Netflix Billing Support

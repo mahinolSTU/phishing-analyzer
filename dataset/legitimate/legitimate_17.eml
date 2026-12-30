@@ -1,0 +1,9 @@
+From: "Accounting Team" <accounts@company.example.com>
+Reply-To: accounts@company.example.com
+To: user@example.com
+Subject: Invoice Received
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+We have received your invoice and will process it according to the normal payment schedule.

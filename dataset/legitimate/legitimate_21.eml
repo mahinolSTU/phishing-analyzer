@@ -1,0 +1,9 @@
+From: "Library Notification" <notice@library.example.edu>
+Reply-To: notice@library.example.edu
+To: user@example.com
+Subject: New Library Resources Available
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Several new academic books and research resources are now available in the library.

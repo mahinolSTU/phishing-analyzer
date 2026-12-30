@@ -1,0 +1,20 @@
+From: "Cloud Storage Notification" <sharing@cloud-files.example.net>
+Reply-To: access-help@example.org
+To: user@example.com
+Subject: A File Has Been Shared With You
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+A confidential document has been shared with you.
+
+You must verify your account and enter your login credentials before you can access the document.
+
+Please complete the verification process immediately.
+
+Access the shared document:
+https://cloud-files.example.net/shared/document
+
+Cloud Storage Support

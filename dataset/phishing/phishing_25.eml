@@ -1,0 +1,15 @@
+From: "Account Recovery Service" <recovery@identity-check.example.net>
+Reply-To: identity-help@example.org
+To: user@example.com
+Subject: Account Recovery Request
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+A recovery request was submitted for your account.
+
+Confirm your password and security code to complete
+the recovery process.
+
+Continue recovery:
+https://identity-check.example.net/recovery

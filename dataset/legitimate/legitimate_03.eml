@@ -1,0 +1,9 @@
+From: "Library Services" <library@university.example.edu>
+Reply-To: library@university.example.edu
+To: user@example.com
+Subject: Library Book Return Reminder
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+This is a reminder that your borrowed library book is due next Monday.

@@ -1,0 +1,9 @@
+From: "Travel Office" <travel@company.example.com>
+Reply-To: travel@company.example.com
+To: user@example.com
+Subject: Travel Booking Confirmation
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Your business trip booking has been confirmed. The itinerary is attached to your booking record.

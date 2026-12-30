@@ -1,0 +1,20 @@
+From: "Online Banking Security" <alerts@secure-banking.example.net>
+Reply-To: payment-help@example.org
+To: user@example.com
+Subject: Urgent: Unusual Payment Detected
+Authentication-Results: mx.example.net; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Customer,
+
+We detected an unusual payment attempt on your bank account.
+
+To prevent further transactions, please confirm your banking details and credit card information immediately.
+
+If you do not verify your account within 24 hours, your account may be temporarily restricted.
+
+Review the payment here:
+http://192.0.2.30/payment-review
+
+Online Banking Security Team

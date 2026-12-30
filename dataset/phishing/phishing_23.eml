@@ -1,0 +1,14 @@
+From: "Customer Support" <support@service-notice.example.net>
+Reply-To: customer-help@example.org
+To: user@example.com
+Subject: Customer Account Review
+Authentication-Results: mx.example.net; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Your account requires a security review.
+
+Confirm your password and personal information immediately.
+
+Complete review:
+http://192.0.2.17/account

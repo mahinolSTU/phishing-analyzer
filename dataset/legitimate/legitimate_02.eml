@@ -1,0 +1,9 @@
+From: "Course Lecturer" <lecturer@university.example.edu>
+Reply-To: lecturer@university.example.edu
+To: user@example.com
+Subject: Lecture Schedule for Next Week
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+The lecture schedule for next week is available on the student portal.

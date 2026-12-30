@@ -1,0 +1,9 @@
+From: "Project Manager" <manager@company.example.com>
+Reply-To: manager@company.example.com
+To: user@example.com
+Subject: Project Deadline Reminder
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Please remember that the project report is due at the end of this month.

@@ -1,0 +1,20 @@
+From: "Invoice Notification" <billing@invoice-service.example.net>
+Reply-To: payments@example.org
+To: user@example.com
+Subject: Outstanding Invoice: Payment Required
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Customer,
+
+Our records indicate that an invoice remains unpaid.
+
+Please review the invoice and confirm your payment details to avoid interruption of service.
+
+The payment must be completed within 24 hours.
+
+Review your invoice:
+https://invoice-service.example.net/payment
+
+Billing Department

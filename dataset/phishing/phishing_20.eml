@@ -1,0 +1,15 @@
+From: "Recruitment Team" <jobs@career-portal.example.net>
+Reply-To: recruitment-help@example.org
+To: user@example.com
+Subject: Your Job Application Requires Action
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Your job application is incomplete.
+
+Sign in and confirm your identity to continue the recruitment
+process.
+
+Continue application:
+https://career-portal.example.net/application

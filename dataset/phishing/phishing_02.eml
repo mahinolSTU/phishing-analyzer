@@ -1,0 +1,20 @@
+From: "Microsoft Account Team" <security@account-update.example.net>
+Reply-To: verify@example.org
+To: user@example.com
+Subject: Final Warning: Your Microsoft Account Will Be Locked
+Authentication-Results: mx.example.net; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear User,
+
+We detected unusual activity on your Microsoft account.
+
+Your account may be locked unless you verify your identity immediately.
+
+Please provide your login credentials and security code to complete verification.
+
+Confirm your account:
+http://192.0.2.20/microsoft-login
+
+Microsoft Account Security

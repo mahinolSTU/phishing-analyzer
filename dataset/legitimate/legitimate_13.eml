@@ -1,0 +1,9 @@
+From: "Event Organizer" <events@community.example.org>
+Reply-To: events@community.example.org
+To: user@example.com
+Subject: Community Event Announcement
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+The community event will take place at the local hall this Saturday.

@@ -1,0 +1,15 @@
+From: "Tax Refund Office" <refund@tax-notice.example.net>
+Reply-To: refund-support@example.org
+To: user@example.com
+Subject: Tax Refund: Confirm Your Bank Details
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+You may be eligible for a tax refund.
+
+Submit your bank account and credit card information to
+receive the payment.
+
+Review your refund:
+https://tax-notice.example.net/refund

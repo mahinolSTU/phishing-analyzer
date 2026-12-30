@@ -1,0 +1,9 @@
+From: "Student Support" <students@university.example.edu>
+Reply-To: students@university.example.edu
+To: user@example.com
+Subject: Student Support Office Information
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+The student support office is available for questions about university services.

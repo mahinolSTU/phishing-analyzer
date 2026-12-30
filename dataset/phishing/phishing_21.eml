@@ -1,0 +1,14 @@
+From: "Software License Team" <license@software-check.example.net>
+Reply-To: license-help@example.org
+To: user@example.com
+Subject: Software License Expiring
+Authentication-Results: mx.example.net; spf=fail; dkim=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Your software license is about to expire.
+
+Verify your account and payment details to renew the license.
+
+Renew license:
+http://192.0.2.16/license

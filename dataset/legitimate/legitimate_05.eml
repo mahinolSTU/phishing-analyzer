@@ -1,0 +1,9 @@
+From: "Project Team" <team@company.example.com>
+Reply-To: team@company.example.com
+To: user@example.com
+Subject: Weekly Project Meeting
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Our weekly project meeting will take place on Wednesday afternoon.

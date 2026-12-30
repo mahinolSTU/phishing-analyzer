@@ -1,0 +1,9 @@
+From: "Webinar Organizer" <webinar@events.example.org>
+Reply-To: webinar@events.example.org
+To: user@example.com
+Subject: Webinar Registration Confirmation
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Your registration for the upcoming webinar has been confirmed.

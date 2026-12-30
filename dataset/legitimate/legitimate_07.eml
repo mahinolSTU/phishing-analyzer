@@ -1,0 +1,9 @@
+From: "IT Support" <it@company.example.com>
+Reply-To: it@company.example.com
+To: user@example.com
+Subject: Scheduled System Maintenance
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+The internal system will be unavailable during scheduled maintenance.

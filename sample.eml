@@ -1,0 +1,7 @@
+From: "PayPal Support" <security@example.com>
+Reply-To: help@example.net
+Subject: Urgent: account suspended
+Authentication-Results: mx.example.org; spf=fail; dkim=none; dmarc=fail
+
+Your account is suspended. Verify your password immediately:
+http://192.0.2.10/login

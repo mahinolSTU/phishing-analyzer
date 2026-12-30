@@ -1,0 +1,22 @@
+From: "Amazon Account Support" <account-alerts@amazon-security.example.net>
+Reply-To: customer-help@example.org
+To: user@example.com
+Subject: Action Required: Amazon Account Verification
+Authentication-Results: mx.example.net; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Customer,
+
+We noticed unusual activity on your Amazon account.
+
+Your account access is temporarily restricted.
+
+Please verify your identity and confirm your password to restore access.
+
+Complete the verification process immediately:
+
+http://192.0.2.40/amazon-verification
+
+Amazon Account Support
+

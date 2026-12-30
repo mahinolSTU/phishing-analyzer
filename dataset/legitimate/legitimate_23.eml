@@ -1,0 +1,9 @@
+From: "Volunteer Coordinator" <volunteer@community.example.org>
+Reply-To: volunteer@community.example.org
+To: user@example.com
+Subject: Volunteer Schedule
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+The volunteer schedule for next month is available to all registered participants.

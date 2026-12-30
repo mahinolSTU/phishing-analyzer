@@ -1,0 +1,14 @@
+From: "HR Department" <hr@company-notice.example.net>
+Reply-To: hr-documents@example.org
+To: user@example.com
+Subject: Review Your Updated Employment Document
+Authentication-Results: mx.example.net; spf=fail; dkim=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+An updated employment document is waiting for your review.
+
+Sign in and provide your login credentials to access the file.
+
+Open document:
+http://192.0.2.13/hr-document

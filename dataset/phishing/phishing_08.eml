@@ -1,0 +1,21 @@
+From: "Document Sharing Notification" <notifications@document-access.example.net>
+Reply-To: document-help@example.org
+To: user@example.com
+Subject: Shared Document: Access Required
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+A document has been shared with you.
+
+You must sign in to review the document and confirm your account access.
+
+Please enter your login credentials to continue.
+
+Open shared document:
+http://192.0.2.80/document
+
+Document Notification Service
+

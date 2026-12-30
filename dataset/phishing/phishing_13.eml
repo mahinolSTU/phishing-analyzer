@@ -1,0 +1,15 @@
+From: "IT Helpdesk" <support@it-help.example.net>
+Reply-To: helpdesk-recovery@example.org
+To: user@example.com
+Subject: Your Mailbox Requires Verification
+Authentication-Results: mx.example.net; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Your mailbox storage is almost full.
+
+Verify your password and security code to prevent account
+restriction.
+
+Continue here:
+http://192.0.2.12/mailbox

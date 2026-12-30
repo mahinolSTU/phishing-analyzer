@@ -1,0 +1,21 @@
+From: "PayPal Security" <security@account-verification.example.net>
+Reply-To: support@example.org
+To: user@example.com
+Subject: Urgent: Verify Your Account
+Authentication-Results: mx.example.net; spf=fail; dkim=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Customer,
+
+Your account has been temporarily suspended.
+
+Please verify your password immediately to restore access.
+
+Failure to complete verification may result in permanent account restriction.
+
+Verify your account here:
+http://192.0.2.10/login
+
+Regards,
+PayPal Security Team

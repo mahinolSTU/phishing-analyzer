@@ -1,0 +1,15 @@
+From: "Delivery Notification" <tracking@parcel-alert.example.net>
+Reply-To: delivery-help@example.org
+To: user@example.com
+Subject: Delivery Address Confirmation Required
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Your parcel delivery could not be completed.
+
+Confirm your address and payment details to arrange another
+delivery attempt.
+
+Update delivery information:
+https://parcel-alert.example.net/confirm

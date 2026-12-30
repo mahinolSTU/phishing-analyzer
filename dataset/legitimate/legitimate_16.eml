@@ -1,0 +1,9 @@
+From: "Training Coordinator" <training@company.example.com>
+Reply-To: training@company.example.com
+To: user@example.com
+Subject: Cybersecurity Training Session
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+The next cybersecurity awareness training session is scheduled for Friday.

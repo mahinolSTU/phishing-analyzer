@@ -1,0 +1,14 @@
+From: "Online Meeting Service" <meeting@video-access.example.net>
+Reply-To: meeting-support@example.org
+To: user@example.com
+Subject: Meeting Recording Available
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Your meeting recording is ready.
+
+Sign in using your account credentials to access the recording.
+
+Watch recording:
+https://video-access.example.net/recording

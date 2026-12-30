@@ -1,0 +1,9 @@
+From: "Meeting Organizer" <organizer@company.example.com>
+Reply-To: organizer@company.example.com
+To: user@example.com
+Subject: Meeting Room Reservation
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+The conference room has been reserved for the team meeting.

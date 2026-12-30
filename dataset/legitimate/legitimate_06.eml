@@ -1,0 +1,9 @@
+From: "Human Resources" <hr@company.example.com>
+Reply-To: hr@company.example.com
+To: user@example.com
+Subject: Annual Leave Policy Update
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+The annual leave policy document has been updated for employees.

@@ -1,0 +1,20 @@
+From: "Facebook Security Team" <security@facebook-alert.example.net>
+Reply-To: account-recovery@example.org
+To: user@example.com
+Subject: Security Alert: Unusual Login Attempt
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+We detected an unusual login attempt on your account.
+
+Please review your account activity and verify your identity to prevent unauthorized access.
+
+Your account access may be restricted if you do not complete the security check.
+
+Review account activity:
+https://facebook-security.example.net/review
+
+Facebook Security Team

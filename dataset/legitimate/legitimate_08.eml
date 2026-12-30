@@ -1,0 +1,9 @@
+From: "Finance Department" <finance@company.example.com>
+Reply-To: finance@company.example.com
+To: user@example.com
+Subject: Monthly Expense Report
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Please submit your monthly expense report through the company portal.

@@ -1,0 +1,9 @@
+From: "Customer Service" <service@shop.example.com>
+Reply-To: service@shop.example.com
+To: user@example.com
+Subject: Your Order Has Been Dispatched
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Your order has been dispatched. You can check its delivery progress on our website.

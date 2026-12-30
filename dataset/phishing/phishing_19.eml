@@ -1,0 +1,15 @@
+From: "Bank Payment Alert" <notice@payment-alert.example.net>
+Reply-To: bank-help@example.org
+To: user@example.com
+Subject: Payment Confirmation Required
+Authentication-Results: mx.example.net; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+A payment is waiting for confirmation.
+
+Confirm your bank account and credit card details immediately
+to avoid transaction cancellation.
+
+Review payment:
+http://192.0.2.15/payment

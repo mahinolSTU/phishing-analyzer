@@ -1,0 +1,15 @@
+From: "Subscription Billing" <billing@subscription-alert.example.net>
+Reply-To: billing-help@example.org
+To: user@example.com
+Subject: Subscription Payment Unsuccessful
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Your latest subscription payment was unsuccessful.
+
+Update your billing information and credit card details
+to avoid interruption of service.
+
+Update payment:
+https://subscription-alert.example.net/billing

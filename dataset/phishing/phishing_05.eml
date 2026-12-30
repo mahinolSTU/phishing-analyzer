@@ -1,0 +1,20 @@
+From: "Google Security Team" <security@google-account.example.net>
+Reply-To: account-help@example.org
+To: user@example.com
+Subject: Security Alert: Verify Your Google Account
+Authentication-Results: mx.example.net; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Google User,
+
+We detected suspicious login activity on your account.
+
+To protect your account, please verify your identity and confirm your password.
+
+Your account may be restricted if you do not complete this action immediately.
+
+Verify your account:
+http://192.0.2.50/google-security
+
+Google Security Team

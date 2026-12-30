@@ -1,0 +1,9 @@
+From: "Bank Customer Service" <service@bank.example.com>
+Reply-To: service@bank.example.com
+To: user@example.com
+Subject: Monthly Account Statement Available
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Your monthly account statement is available through your usual online banking service.
